@@ -4,7 +4,9 @@
 RDSの学習ハードルを下げるのを目的とした、基本知識もりもりドキュメントです。
 以下のページを参考に作成しました。
 - [Amazon RDS](https://qiita.com/leomaro7/items/9ac81ae543689a15b322)
-- 
+- [Amazon RDSとは](https://qiita.com/miyuki_samitani/items/91b7c6325d94c3e19ba1)
+- [【AWS】RDSのまとめ](https://qiita.com/gackky/items/9aaaeee3dc7c76d66823)
+- [Amazon RDS](https://qiita.com/naoya_ok/items/90a91344106349c8f7da) ←要点が絞られてて勉強になりました。ぜひご参照。
 - [AWS DBまとめ](https://qiita.com/yoshiki_mbp/items/83cdebc43c073b692376)
 
 ## Amazon RDSとは
@@ -131,7 +133,7 @@ Amazon Relational Database Service (Amazon RDS) は、クラウド内でデー�
 
 </details>
 
-以下のような**データベースエンジン（RDBMS）**から選択できる：
+以下のような **データベースエンジン（RDBMS）** から選択できる：
 - Amazon Aurora（MySQLおよびPostgreSQL互換）
 - MySQL
 - MariaDB
