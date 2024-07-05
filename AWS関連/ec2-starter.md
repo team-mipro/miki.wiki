@@ -11,7 +11,7 @@ EC2についてさらっと理解した気になって心理的ハードルを�
 
 Amazon EC2 (Amazon Elastic Compute Cloud)は、AWSが提供するクラウド上でOS付きの仮想マシン（VM）を作成できるサービス。インターネット上に自分専用のパソコン（サーバ）を立ち上げるような感覚で利用できる。
 
-EC2は、**IaaS (Infrastructure as a Service)**に分類されるサービスで、インフラストラクチャをクラウド上で提供する。IaaSの中でも最も有名で広く用いられており、AWSの主要サービスの一つ。
+EC2は、 **IaaS (Infrastructure as a Service)** に分類されるサービスで、インフラストラクチャをクラウド上で提供する。IaaSの中でも最も有名で広く用いられており、AWSの主要サービスの一つ。
 
 <details><summary>IaaSとは？</summary>
 
@@ -81,7 +81,6 @@ AMI (Amazon Machine Images)はインスタンス起動時に実行されるOSイ
 | Mac OS         | Mac     | Mac OS                      |
 
 初心者はAmazon Linuxを選ぶと良い。  
-※ アカトレDSでは`Ubuntu`を使おうかな。ローカルでも使っているので。
 
 <details><summary>UbuntuとAWS Linuxの比較</summary>
 
