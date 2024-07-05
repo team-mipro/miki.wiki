@@ -1,0 +1,3 @@
+- Home
+- AWS関連
+  - [EC2入門](./AWS関連/EC2入門.md)
