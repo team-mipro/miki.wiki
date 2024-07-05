@@ -1,3 +1,3 @@
-- Home
+- Home(Home)
 - AWS関連
-  - [EC2入門](./AWS関連/EC2入門.md)
+  - [EC2入門](ec2-starter)
